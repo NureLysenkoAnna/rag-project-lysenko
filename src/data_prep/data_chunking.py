@@ -1,4 +1,5 @@
 import json
+from config.settings import CORPUS_PATH, DATA_DIR
 
 # Налаштування чанкування
 CHUNK_SIZE = 300    # максимальна кількість слів у чанку
@@ -59,4 +60,4 @@ def build_corpus(input_json, output_jsonl):
 
 
 if __name__ == "__main__":
-    build_corpus("data/cleaned_posts.json", "data/data_corpus.jsonl")
+    build_corpus(DATA_DIR / "cleaned_posts.json", CORPUS_PATH)

@@ -4,6 +4,7 @@ import os
 import xml.etree.ElementTree as ET
 
 from bs4 import BeautifulSoup
+from config.settings import DATA_DIR
 
 KEYWORDS = {'succulent', 'cactus', 'cacti', 'aloe', 'echeveria', 'crassula'}
 MIN_LENGTH = 100
@@ -80,4 +81,4 @@ def extract_and_clean(xml_file, output_json):
 
 
 if __name__ == "__main__":
-    extract_and_clean("data/Posts.xml", "data/cleaned_posts.json")
+    extract_and_clean(DATA_DIR / "Posts.xml", DATA_DIR / "cleaned_posts.json")

@@ -1,6 +1,8 @@
 import json
 from collections import Counter
 
+from config.settings import CORPUS_PATH, DATA_DIR
+
 IGNORE_WORDS = {
     'the', 'and', 'to', 'a', 'of', 'in', 'is', 'it', 'i', 'that', 'for', 'you', 'your', 'are',
     'with', 'on', 'this', 'have', 'my', 'can', 'but', 'as', 'be', 'not', 'if', 'or',
@@ -43,4 +45,4 @@ def analyze_corpus(cleaned_json, final_jsonl):
     print(f"Топ-20 слів:\n{top_20_words}")
 
 if __name__ == "__main__":
-    analyze_corpus("data/cleaned_posts.json", "data/data_corpus.jsonl")
+    analyze_corpus(DATA_DIR / "cleaned_posts.json", CORPUS_PATH)
