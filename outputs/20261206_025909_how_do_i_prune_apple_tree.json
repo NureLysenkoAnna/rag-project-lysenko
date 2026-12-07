@@ -1,0 +1,24 @@
+{
+  "query": "how do i prune apple trees in winter for better fruit yield?",
+  "answer": "I do not have enough information in the provided context to answer this question. The context sources do not mention pruning apple trees in winter for better fruit yield.",
+  "sources": [],
+  "statistics": {
+    "search_mode": "hybrid (RRF)",
+    "model": "llama3.2:3b",
+    "top_k": 5,
+    "retrieved_chunks": [
+      "34741_1",
+      "36331_1",
+      "17785_1",
+      "19306_1",
+      "2913_2"
+    ],
+    "contract_passed": true,
+    "is_refusal": true,
+    "attempts": 1,
+    "validation_reason": "Valid refusal due to insufficient context.",
+    "retrieval_time_sec": 2.08,
+    "generation_time_sec": 2.74,
+    "total_time_sec": 4.82
+  }
+}

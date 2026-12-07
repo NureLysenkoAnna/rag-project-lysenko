@@ -1,0 +1,39 @@
+{
+  "query": "my aloe plant snapped off at the stem, can i save it by rooting the broken piece?",
+  "answer": "Yes, you can save the broken piece of your aloe plant by rooting it. According to [1], you can plant the broken stem in sandy soil, water it well but let it drain completely, and stick the stem into the soil. Keep it in bright but not direct light, and water it sparingly. You can be pretty sure it has rooted when you try to gently tug it out of the soil but it resists, and almost certain of rooting when it begins to put on new growth [1].\n\nAlternatively, you can take a leaf cutting and plant it up, as described in [2]. Remove a healthy leaf from the stem, leave it to dry out for two or three days, and then insert it firmly in moist potting soil. Place the pot in a bright but sunless place and water sparingly. This method has a higher success rate, especially if you're looking for instant gratification [2].",
+  "sources": [
+    {
+      "source_num": 1,
+      "chunk_id": "9220_1",
+      "doc_id": "9220",
+      "score": 5,
+      "url": "https://gardening.stackexchange.com/a/9220"
+    },
+    {
+      "source_num": 2,
+      "chunk_id": "1567_1",
+      "doc_id": "1567",
+      "score": 17,
+      "url": "https://gardening.stackexchange.com/a/1567"
+    }
+  ],
+  "statistics": {
+    "search_mode": "hybrid (RRF)",
+    "model": "llama3.2:3b",
+    "top_k": 5,
+    "retrieved_chunks": [
+      "9220_1",
+      "1567_1",
+      "36747_1",
+      "46233_1",
+      "65332_1"
+    ],
+    "contract_passed": true,
+    "is_refusal": false,
+    "attempts": 1,
+    "validation_reason": "Citation contract satisfied.",
+    "retrieval_time_sec": 2.34,
+    "generation_time_sec": 35.04,
+    "total_time_sec": 37.38
+  }
+}

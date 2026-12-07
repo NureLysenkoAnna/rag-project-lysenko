@@ -1,0 +1,46 @@
+{
+  "query": "can i plant succulents in a glass jar without drainage holes?",
+  "answer": "No, it's not recommended to plant succulents in a glass jar without drainage holes [2]. Succulents require good, sharp drainage to prevent fungal infections and root rot [2]. The glass jar will likely cause algal growth, which can indicate the soil is too damp [4]. Additionally, the small depth of soil in the jar may cause the plant's roots to become waterlogged, leading to poor health [1].",
+  "sources": [
+    {
+      "source_num": 1,
+      "chunk_id": "42852_1",
+      "doc_id": "42852",
+      "score": 1,
+      "url": "https://gardening.stackexchange.com/a/42852"
+    },
+    {
+      "source_num": 2,
+      "chunk_id": "6012_1",
+      "doc_id": "6012",
+      "score": 2,
+      "url": "https://gardening.stackexchange.com/a/6012"
+    },
+    {
+      "source_num": 4,
+      "chunk_id": "49858_1",
+      "doc_id": "49858",
+      "score": 1,
+      "url": "https://gardening.stackexchange.com/a/49858"
+    }
+  ],
+  "statistics": {
+    "search_mode": "hybrid (RRF)",
+    "model": "llama3.2:3b",
+    "top_k": 5,
+    "retrieved_chunks": [
+      "42852_1",
+      "6012_1",
+      "43257_1",
+      "49858_1",
+      "30278_1"
+    ],
+    "contract_passed": true,
+    "is_refusal": false,
+    "attempts": 1,
+    "validation_reason": "Citation contract satisfied.",
+    "retrieval_time_sec": 2.11,
+    "generation_time_sec": 28.83,
+    "total_time_sec": 30.94
+  }
+}

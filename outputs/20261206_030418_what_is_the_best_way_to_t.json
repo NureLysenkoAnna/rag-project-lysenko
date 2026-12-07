@@ -1,0 +1,24 @@
+{
+  "query": "what is the best way to train a puppy?",
+  "answer": "I do not have enough information in the provided context to answer the question \"what is the best way to train a puppy?\" The context sources are related to cactus and succulent care, and do not mention anything about training puppies.",
+  "sources": [],
+  "statistics": {
+    "search_mode": "hybrid (RRF)",
+    "model": "llama3.2:3b",
+    "top_k": 5,
+    "retrieved_chunks": [
+      "34880_2",
+      "51609_1",
+      "37346_1",
+      "32700_1",
+      "14140_1"
+    ],
+    "contract_passed": true,
+    "is_refusal": true,
+    "attempts": 1,
+    "validation_reason": "Valid refusal due to insufficient context.",
+    "retrieval_time_sec": 2.31,
+    "generation_time_sec": 5.57,
+    "total_time_sec": 7.88
+  }
+}
