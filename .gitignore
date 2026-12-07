@@ -1,0 +1,4 @@
+.venv/
+
+data/embeddings.npy
+chroma_db/
