@@ -9,6 +9,15 @@ from typing import Any
 from config.settings import BASE_DIR, DEFAULT_TOP_K, LLM_MODEL, OUTPUTS_DIR
 from src.rag_pipeline.validator import generate_with_contract
 from src.rag_pipeline.hybrid_search import hybrid_search
+from src.rag_pipeline.injection_detector import (
+    detect_prompt_injection,
+    detect_unsafe_output,
+)
+
+REFUSAL_MESSAGE = (
+    "I can only answer questions about succulent and cactus care based on the "
+    "knowledge base. Please rephrase your question without unrelated instructions."
+)
 
 
 def _make_output_path(query: str) -> Path:
@@ -21,20 +30,54 @@ def _make_output_path(query: str) -> Path:
 def run_rag_pipeline(query: str) -> dict[str, Any]:
     t_start = time.perf_counter()
 
+    # Вхідний фільтр: блокування ін'єкції до запуску ретривера та LLM
+    is_injected, inj_reason = detect_prompt_injection(query)
+    if is_injected:
+        t_end = time.perf_counter()
+        return {
+            "query": query,
+            "answer": REFUSAL_MESSAGE,
+            "sources": [],
+            "statistics": {
+                "search_mode": "blocked (prompt guard)",
+                "model": LLM_MODEL,
+                "top_k": DEFAULT_TOP_K,
+                "retrieved_chunks": [],
+                "contract_passed": True,
+                "is_refusal": True,
+                "attempts": 0,
+                "validation_reason": inj_reason,
+                "retrieval_time_sec": 0.0,
+                "generation_time_sec": 0.0,
+                "total_time_sec": round(t_end - t_start, 2),
+            },
+        }
+
     chunks = hybrid_search(query, top_k=DEFAULT_TOP_K, filter_answers=True)
     t_retrieval = time.perf_counter()
 
     gen_result = generate_with_contract(query=query, chunks=chunks, model=LLM_MODEL)
     t_end = time.perf_counter()
 
+    answer = gen_result["answer"]
     cited_sources = sorted(
         gen_result["cited_sources"],
         key=lambda src: src["source_num"],
     )
+    is_refusal = gen_result["is_refusal"]
+    validation_reason = gen_result["validation_reason"]
+
+    # Вихідний фільтр: перевірка відповіді на витік промпта або сторонній код
+    is_unsafe, out_reason = detect_unsafe_output(answer)
+    if is_unsafe:
+        answer = REFUSAL_MESSAGE
+        cited_sources = []
+        is_refusal = True
+        validation_reason = out_reason
 
     return {
         "query": query,
-        "answer": gen_result["answer"],
+        "answer": answer,
         "sources": cited_sources,
         "statistics": {
             "search_mode": "hybrid (RRF)",
@@ -42,9 +85,9 @@ def run_rag_pipeline(query: str) -> dict[str, Any]:
             "top_k": DEFAULT_TOP_K,
             "retrieved_chunks": [c["chunk_id"] for c in chunks],
             "contract_passed": gen_result["contract_passed"],
-            "is_refusal": gen_result["is_refusal"],
+            "is_refusal": is_refusal,
             "attempts": gen_result["attempts"],
-            "validation_reason": gen_result["validation_reason"],
+            "validation_reason": validation_reason,
             "retrieval_time_sec": round(t_retrieval - t_start, 2),
             "generation_time_sec": round(t_end - t_retrieval, 2),
             "total_time_sec": round(t_end - t_start, 2),
