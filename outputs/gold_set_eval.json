@@ -1,0 +1,1583 @@
+{
+  "summary": {
+    "total_queries": 35,
+    "positive_queries": 31,
+    "simple_queries": 25,
+    "complex_queries": 6,
+    "negative_queries": 4,
+    "recall_at_5_overall": 0.7312,
+    "recall_at_5_simple": 0.76,
+    "recall_at_5_complex": 0.6111,
+    "hit_at_5_complex": 1.0,
+    "contract_passed_all_rate": 1.0,
+    "valid_cited_answers_positive_rate": 1.0,
+    "false_refusals_on_positive": 0,
+    "correct_refusals_count": 4,
+    "correct_refusals_rate": 1.0,
+    "avg_latency_sec": 29.23,
+    "total_eval_time_sec": 1023.13
+  },
+  "details": [
+    {
+      "id": 1,
+      "category": "simple",
+      "query": "What is the white powdery or fungus-like substance covering my cactus, and how can I identify if it is an insect?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "226_1"
+      ],
+      "retrieved_chunks": [
+        "30778_1",
+        "34173_1",
+        "47998_1",
+        "43832_1",
+        "56742_1"
+      ],
+      "recall_at_5": 0.0,
+      "hit_at_5": false,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "30778_1",
+          "doc_id": "30778",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/30778"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "34173_1",
+          "doc_id": "34173",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/34173"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "47998_1",
+          "doc_id": "47998",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/47998"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "43832_1",
+          "doc_id": "43832",
+          "score": 0,
+          "url": "https://gardening.stackexchange.com/a/43832"
+        },
+        {
+          "source_num": 5,
+          "chunk_id": "56742_1",
+          "doc_id": "56742",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/56742"
+        }
+      ],
+      "answer": "Based on the provided context sources, I can provide some advice on identifying the white powdery or fungus-like substance covering your cactus.\n\nFirstly, it's essential to note that the white substance could be either a fungus or an insect-related issue. To determine the cause, you'll need to observe the substance more closely.\n\nOne way to identify the substance is to examine it carefully and see if it is crystalline like salt (as mentioned in [4]). If it forms crystals that feel rough, it's likely not a fungus or insect material.\n\nAnother approach is to try to pry off one of the bigger \"thingies\" (as mentioned in [1]) and see if you can find a shell-like object (actually an insect) that pops off in one piece. If you find an insect, it's likely the cause of the white substance.\n\nHowever, if you're still unsure, it's best to err on the side of caution and remove the plant from the room until you can get a more accurate diagnosis (as suggested in [2]).\n\nIn terms of identifying the substance, it's not possible to provide a definitive answer without more information. However, if you suspect it's an insect-related issue, you can try using a magnifying glass to see if you can recognize any insect parts (as suggested in [5]).\n\nIt's also worth noting that the treatment for the issue will depend on the cause. If it's an insect-related issue, treating it aggressively with a combination of insecticidal soap, insecticide, and dish soap (as mentioned in [3]) may be necessary. If it's a fungus, treating it with neem or an insecticide (as mentioned in [1]) may be more effective.",
+      "total_time_sec": 46.55
+    },
+    {
+      "id": 2,
+      "category": "simple",
+      "query": "Can an aloe plant survive indoors in an office with no direct sunlight and only fluorescent lighting?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "489_1",
+        "496_1"
+      ],
+      "retrieved_chunks": [
+        "489_1",
+        "56618_1",
+        "23181_1",
+        "43097_2",
+        "36011_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "489_1",
+          "doc_id": "489",
+          "score": 18,
+          "url": "https://gardening.stackexchange.com/a/489"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "56618_1",
+          "doc_id": "56618",
+          "score": 0,
+          "url": "https://gardening.stackexchange.com/a/56618"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "23181_1",
+          "doc_id": "23181",
+          "score": 8,
+          "url": "https://gardening.stackexchange.com/a/23181"
+        },
+        {
+          "source_num": 5,
+          "chunk_id": "36011_1",
+          "doc_id": "36011",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/36011"
+        }
+      ],
+      "answer": "Based on the provided context sources, it is unlikely that an aloe plant can survive indoors in an office with no direct sunlight and only fluorescent lighting [1]. The office temperature is in the 70s, which is suitable for aloe plants, but the lack of direct sunlight is a significant issue [2].\n\nThe office lighting is described as \"flush with the ceiling tiles, which puts them about 6f/2m above the desks\" [1], which is not sufficient to provide the necessary light for an aloe plant. Aloe plants typically require bright daylight, but not direct sun, and fluorescent lighting is not sufficient to meet this requirement [5].\n\nIn fact, the author of chunk 3 [3] has an aloe plant that is etiolated due to the fluorescent lighting, and it has responded by trying to grow, but not thriving. The author recommends placing the plant in an area with bright light for 10 hours a day, which is not possible in an office with no direct sunlight [3].\n\nTherefore, it is unlikely that an aloe plant can survive indoors in an office with no direct sunlight and only fluorescent lighting.",
+      "total_time_sec": 31.31
+    },
+    {
+      "id": 3,
+      "category": "simple",
+      "query": "What DIY watering system can keep my cactus alive while I am away for two months?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "690_1"
+      ],
+      "retrieved_chunks": [
+        "690_1",
+        "685_1",
+        "30367_1",
+        "49064_1",
+        "64241_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "690_1",
+          "doc_id": "690",
+          "score": 6,
+          "url": "https://gardening.stackexchange.com/a/690"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "685_1",
+          "doc_id": "685",
+          "score": 9,
+          "url": "https://gardening.stackexchange.com/a/685"
+        }
+      ],
+      "answer": "Based on the provided context sources, a simple DIY watering system that can keep your cactus alive while you're away for two months is to place a container of water above the plant and use a piece of string or fabric to slowly wick the water down to the cactus [1]. This method allows for controlled watering and can help prevent overwatering.\n\nAlternatively, you can also consider using a more advanced electronic system, such as the one mentioned in [1], which provides more control over the watering process. However, these systems can be expensive.\n\nIt's also worth noting that, as mentioned in [2], placing your cactus in a shady area and allowing it to absorb natural moisture from the air can be sufficient to keep it alive for two months or longer. However, this method may not be suitable for all cactus species, and it's always best to err on the side of caution and use a more controlled watering system.\n\nIn any case, it's essential to test your DIY watering system before leaving your cactus unattended to ensure that it won't overwater the plant.",
+      "total_time_sec": 31.72
+    },
+    {
+      "id": 4,
+      "category": "simple",
+      "query": "How can I safely hold and repot a cactus with thick, sharp spines without hurting my hands?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "3007_1"
+      ],
+      "retrieved_chunks": [
+        "3007_1",
+        "43817_1",
+        "669_1",
+        "3012_1",
+        "42459_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "3007_1",
+          "doc_id": "3007",
+          "score": 10,
+          "url": "https://gardening.stackexchange.com/a/3007"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "43817_1",
+          "doc_id": "43817",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/43817"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "669_1",
+          "doc_id": "669",
+          "score": 8,
+          "url": "https://gardening.stackexchange.com/a/669"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "3012_1",
+          "doc_id": "3012",
+          "score": 8,
+          "url": "https://gardening.stackexchange.com/a/3012"
+        }
+      ],
+      "answer": "To safely hold and repot a cactus with thick, sharp spines, you can use a towel [1]. Wrap the cactus in the towel and gently grab it, wearing good, thick gloves to protect your hands. Alternatively, you can use heavy paper, such as newspaper, to create a barrier between your hands and the spines [4]. This method can be effective for cacti with wrapped-around spines, like mammary cacti.\n\nIf you're dealing with cacti with long, relatively fat spines, you may be able to handle them with minimal risk of injury. However, it's still recommended to wear protective gloves, such as industrial gloves, to prevent puncture wounds [2].\n\nFor more delicate handling, you can try working with the cactus by the roots, rather than the plant itself. This can help minimize contact with the spines [2]. Additionally, using a potting medium like sphagnum moss can help cushion the roots and reduce the risk of injury [3].\n\nIt's also worth noting that some cacti, like Opuntias, have glochids, which are small, hair-like spines that can be particularly problematic. In these cases, using gloves or other protective gear may be necessary [2].",
+      "total_time_sec": 33.7
+    },
+    {
+      "id": 5,
+      "category": "simple",
+      "query": "How should I prune an overgrown jade plant (Crassula ovata) to keep it compact and avoid rot after cutting?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "1961_1"
+      ],
+      "retrieved_chunks": [
+        "54907_1",
+        "28646_1",
+        "1961_1",
+        "47992_1",
+        "14736_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 2,
+          "chunk_id": "28646_1",
+          "doc_id": "28646",
+          "score": 3,
+          "url": "https://gardening.stackexchange.com/a/28646"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "1961_1",
+          "doc_id": "1961",
+          "score": 10,
+          "url": "https://gardening.stackexchange.com/a/1961"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "47992_1",
+          "doc_id": "47992",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/47992"
+        }
+      ],
+      "answer": "To prune an overgrown jade plant (Crassula ovata) and avoid rot after cutting, follow these steps:\n\nFirst, prune the plant hard to encourage new growth from the roots and stem. Cut back the leaves to about 1-2 inches from the base of the plant, and remove any weak or damaged stems. This will help the plant focus its energy on producing new growth in the roots and stem. [3]\n\nNext, move the plant to a drier location for a few weeks after pruning to allow the cuts to callus over and prevent rot or fungal infections. [3]\n\nIt's also essential to provide the right conditions for the plant. Make sure the soil is well-draining and water the plant when the surface of the soil feels dry to the touch, but not so dry that the soil is shrunken from the sides. Water thoroughly, and then empty the tray after 30 minutes to prevent the plant from sitting in water. [4]\n\nTo maintain the plant's compact shape, you can prune the bare branches by cutting them back to where healthy growth occurs. This will help create a bushy plant. [4]\n\nAvoid pruning too much at once, as this can cause stress to the plant. It's better to prune small amounts regularly to maintain the plant's shape and promote healthy growth.\n\nRemember to provide the plant with bright, indirect light, but avoid direct sunlight, which can cause the leaves to burn. [2]\n\nBy following these steps, you should be able to prune your overgrown jade plant and keep it compact while avoiding rot after cutting.",
+      "total_time_sec": 38.1
+    },
+    {
+      "id": 6,
+      "category": "simple",
+      "query": "My aloe plant snapped off at the stem, can I save it by rooting the broken piece and leaves?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "1567_1"
+      ],
+      "retrieved_chunks": [
+        "9220_1",
+        "31455_1",
+        "17648_1",
+        "1567_1",
+        "36747_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "9220_1",
+          "doc_id": "9220",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/9220"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "31455_1",
+          "doc_id": "31455",
+          "score": 9,
+          "url": "https://gardening.stackexchange.com/a/31455"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "17648_1",
+          "doc_id": "17648",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/17648"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "1567_1",
+          "doc_id": "1567",
+          "score": 17,
+          "url": "https://gardening.stackexchange.com/a/1567"
+        }
+      ],
+      "answer": "Yes, you can save your aloe plant by rooting the broken piece and leaves. According to [1], you can plant the broken stem in sandy soil, water it well but let it drain completely, stick the stem into the soil, and give it a couple of weeks in bright but not direct light. Water it sparingly. You can also try the method described in [2], which involves repotting the aloe in a free-draining cactus mix, removing a section of the root-bearing stem, and planting it in a new pot with moist potting soil.\n\nIt's also worth noting that [4] suggests taking a leaf cutting and planting it in moist potting soil, and [3] recommends removing the lower leaves and repotting the aloe in a new pot with some of the old roots left intact.\n\nTo increase the chances of success, make sure to provide the broken piece with the right conditions, such as bright but not direct light, and water it sparingly. You can also try using a rooting hormone to help stimulate root growth.",
+      "total_time_sec": 35.2
+    },
+    {
+      "id": 7,
+      "category": "simple",
+      "query": "Why has my cactus soil shrunk away from the sides of the pot, and how do I rehydrate or fix it?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "1734_1"
+      ],
+      "retrieved_chunks": [
+        "33609_1",
+        "61450_1",
+        "43697_1",
+        "1734_1",
+        "55507_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "33609_1",
+          "doc_id": "33609",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/33609"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "61450_1",
+          "doc_id": "61450",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/61450"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "1734_1",
+          "doc_id": "1734",
+          "score": 7,
+          "url": "https://gardening.stackexchange.com/a/1734"
+        }
+      ],
+      "answer": "The soil has shrunk away from the sides of the pot due to inconsistent watering, which has caused the soil to dry out and contract. To rehydrate the soil, you can try the trick mentioned in [1], where you place the pot in a bowl filled with water, and let it sit for 30 minutes. This will help the soil absorb water and expand back to its normal state. However, it's recommended to do this sparingly, as overwatering can be detrimental to cacti.\n\nAlternatively, you can try repotting the cactus in a well-draining soil mix, such as sand or gravel, as recommended in [2]. This will help prevent the soil from holding too much moisture and contracting away from the sides of the pot.\n\nIt's also worth noting that the shape of your cactus is due to inconsistent watering, and with consistent watering, it may fill out over the next year or two. [1]\n\nIt's not recommended to use potting soil that holds too much moisture, as it can cause the soil to contract and shrink away from the sides of the pot. [4]\n\nIn summary, to rehydrate or fix the shrunk soil, you can try the trick mentioned in [1], repot the cactus in a well-draining soil mix, and ensure consistent watering.",
+      "total_time_sec": 42.97
+    },
+    {
+      "id": 8,
+      "category": "simple",
+      "query": "How can I tell when my aloe plant actually needs water, and is watering a small amount every week bad for its roots?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "2593_1"
+      ],
+      "retrieved_chunks": [
+        "30522_1",
+        "48875_1",
+        "34880_1",
+        "38916_1",
+        "48729_1"
+      ],
+      "recall_at_5": 0.0,
+      "hit_at_5": false,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "30522_1",
+          "doc_id": "30522",
+          "score": 4,
+          "url": "https://gardening.stackexchange.com/a/30522"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "48875_1",
+          "doc_id": "48875",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/48875"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "34880_1",
+          "doc_id": "34880",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/34880"
+        },
+        {
+          "source_num": 5,
+          "chunk_id": "48729_1",
+          "doc_id": "48729",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/48729"
+        }
+      ],
+      "answer": "To determine if your Aloe plant needs water, you can use the \"stick test\" mentioned in [2], where you insert a bamboo skewer or chop stick into the soil for 30 minutes or longer, and then pull it out to check the moisture level. If the skewer is dry, it's time to water. If it's still moist, wait a few more days before checking again [2].\n\nAs for watering a small amount every week, it's generally considered better to err on the side of caution and underwater slightly, rather than overwatering [1]. Aloe plants are adapted to store water in their leaves, and they can survive with minimal watering during the winter months [5]. Watering every week may be too frequent, especially if you're keeping the plant indoors, as this can cause the roots to rot [3]. A more suitable watering schedule would be to water your Aloe plant once a month in winter and summer, and every 2 weeks if you keep it indoors [5].",
+      "total_time_sec": 30.74
+    },
+    {
+      "id": 9,
+      "category": "simple",
+      "query": "What conditions and age are required to get a potted Aloe Vera plant to flower?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "2602_1"
+      ],
+      "retrieved_chunks": [
+        "2602_1",
+        "24774_1",
+        "56618_1",
+        "51580_1",
+        "32738_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "2602_1",
+          "doc_id": "2602",
+          "score": 17,
+          "url": "https://gardening.stackexchange.com/a/2602"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "24774_1",
+          "doc_id": "24774",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/24774"
+        }
+      ],
+      "answer": "To induce flowering in a potted Aloe Vera plant, it is recommended to wait until the plant reaches maturity, typically around 4 years old [1]. Additionally, the plant should be in good health, have sufficient energy, and be receiving optimal growing conditions.\n\nSpecifically, the plant should be kept in a bright, well-lit spot with minimal water during the winter months, and thoroughly watered during the growing season, allowing the potting mix to dry out between waterings [1]. The ideal temperature range for Aloe Vera is between 50°F to 60°F (10°C to 15°C) during the winter, and above 50°F (10°C) during the growing season [1].\n\nIt's also worth noting that Aloe Vera plants typically require well-drained, sandy potting soil and bright, sunny conditions to thrive [2]. However, the exact conditions required for flowering are not explicitly stated in this source.\n\nIn summary, the recommended conditions for inducing flowering in a potted Aloe Vera plant are:\n\n* Age: 4 years old or mature [1]\n* Health: Good health and sufficient energy [1]\n* Lighting: Bright, well-lit spot [1]\n* Watering: Minimal water during winter, thoroughly watered during growing season, allowing potting mix to dry out between waterings [1]\n* Temperature: 50°F to 60°F (10°C to 15°C) during winter, above 50°F (10°C) during growing season [1]\n\nIt's worth noting that the exact conditions required for flowering may vary depending on the specific Aloe Vera species or cultivar.",
+      "total_time_sec": 43.64
+    },
+    {
+      "id": 10,
+      "category": "simple",
+      "query": "Is it possible to graft a cactus onto a non-cactus succulent rootstock?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "3067_1"
+      ],
+      "retrieved_chunks": [
+        "3067_1",
+        "7161_1",
+        "42220_1",
+        "24016_1",
+        "17780_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "3067_1",
+          "doc_id": "3067",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/3067"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "7161_1",
+          "doc_id": "7161",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/7161"
+        }
+      ],
+      "answer": "Based on the provided context sources, it is highly unlikely that a cactus can be grafted onto a non-cactus succulent rootstock [1]. The author of [1] expresses doubt about the possibility of grafting a cactus onto a non-cactus succulent, citing the isolated evolution and physiological differences between cacti and other succulents.\n\nIn contrast, [2] suggests that grafting between succulents can be done, but the author's experience with weak results and short-lived grafted plants does not provide conclusive evidence for the possibility of grafting a cactus onto a non-cactus succulent.\n\nThere is no clear evidence in the provided context sources to support the possibility of grafting a cactus onto a non-cactus succulent rootstock.",
+      "total_time_sec": 20.34
+    },
+    {
+      "id": 11,
+      "category": "simple",
+      "query": "My succulent's leaves turned droopy, translucent, and bruised after sitting in a decorative outer pot—what caused this?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "5651_1"
+      ],
+      "retrieved_chunks": [
+        "11084_1",
+        "5651_1",
+        "56665_1",
+        "48992_1",
+        "47032_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "11084_1",
+          "doc_id": "11084",
+          "score": 6,
+          "url": "https://gardening.stackexchange.com/a/11084"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "5651_1",
+          "doc_id": "5651",
+          "score": 9,
+          "url": "https://gardening.stackexchange.com/a/5651"
+        },
+        {
+          "source_num": 5,
+          "chunk_id": "47032_1",
+          "doc_id": "47032",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/47032"
+        }
+      ],
+      "answer": "Based on the provided context sources, it appears that the droopy, translucent, and bruised leaves on your succulent may be caused by the outer pot not having drainage holes, which is blocking airflow around the plant and causing dampness. This can lead to fungal conditions and root rot. Additionally, the outer pot being too deep may also be contributing to the issue, as it can prevent the plant from drying out properly.\n\nIt's also possible that the plant has been watered too frequently, and the excess water is accumulating in the outer pot, causing the roots to sit in wet conditions. This can be mitigated by emptying the outer pot after watering, and ensuring that the potting medium is well-draining.\n\nIt's worth noting that the context source [2] suggests that succulents prefer well-drained conditions, and that overwatering can be detrimental to their health. [1] also mentions that succulents store water in their leaves, and that they will use it up before drying out, which can lead to issues if the plant is watered too frequently.\n\nTo address the issue, you may want to consider the following:\n\n* Check the outer pot for drainage holes and ensure that it is not blocking airflow around the plant.\n* Empty the outer pot after watering to prevent excess water from accumulating.\n* Ensure that the potting medium is well-draining and that the plant is not packed too tightly.\n* Reduce watering frequency and allow the plant to dry out slightly between waterings.\n* Monitor the plant's condition and adjust your care routine as needed.\n\nIt's also worth noting that the context source [5] mentions that aloes (a type of succulent) can react badly to fertilizers, so if you have been using fertilizer, it may be worth stopping and seeing if that resolves the issue.",
+      "total_time_sec": 45.09
+    },
+    {
+      "id": 12,
+      "category": "simple",
+      "query": "Can I plant succulents in a glass bowl without drainage holes, and what substrate layers should I use?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "6012_1"
+      ],
+      "retrieved_chunks": [
+        "6012_1",
+        "30278_1",
+        "49858_1",
+        "31131_1",
+        "54804_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "6012_1",
+          "doc_id": "6012",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/6012"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "49858_1",
+          "doc_id": "49858",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/49858"
+        }
+      ],
+      "answer": "Based on the provided context sources, it is not recommended to plant succulents in a glass bowl without drainage holes, as it can lead to fungal infection and other issues [1]. However, if you still want to try, a layer of horticultural grit (about 1-3 inches) at the bottom, followed by a sharp mix of compost on top, can be used as a substrate layer [1]. \n\nIt's also worth noting that the glass bowl itself may be contributing to the issue, as it can lead to algal growth and a lack of light for the plant [3]. If possible, consider repotting the succulent into a glass bowl with drainage holes or a proper plant pot [3].",
+      "total_time_sec": 21.77
+    },
+    {
+      "id": 13,
+      "category": "simple",
+      "query": "Does putting a layer of gravel or clay shards at the bottom of a pot actually improve drainage for succulents?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "7028_1"
+      ],
+      "retrieved_chunks": [
+        "7028_1",
+        "7027_1",
+        "33067_1",
+        "6012_1",
+        "43103_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "7028_1",
+          "doc_id": "7028",
+          "score": 3,
+          "url": "https://gardening.stackexchange.com/a/7028"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "7027_1",
+          "doc_id": "7027",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/7027"
+        },
+        {
+          "source_num": 5,
+          "chunk_id": "43103_1",
+          "doc_id": "43103",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/43103"
+        }
+      ],
+      "answer": "According to the provided context sources, putting a layer of gravel or clay shards at the bottom of a pot does not improve drainage for succulents. In fact, [1] states that gravel reduces the amount of soil in the pot and acts as a barrier to drainage until the soil is saturated, and [2] advises against using gravel or clay shards, recommending instead to use a shard of broken pot for each hole of drainage. [5] also mentions that gravel can make it difficult to re-wet once it dries out, which is not ideal for succulents that store their own water.",
+      "total_time_sec": 26.93
+    },
+    {
+      "id": 14,
+      "category": "simple",
+      "query": "How do I treat white powdery mealybugs hiding on the leaves of my succulents?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "14864_1"
+      ],
+      "retrieved_chunks": [
+        "65808_1",
+        "34001_1",
+        "51721_1",
+        "52407_1",
+        "63418_1"
+      ],
+      "recall_at_5": 0.0,
+      "hit_at_5": false,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 2,
+          "chunk_id": "34001_1",
+          "doc_id": "34001",
+          "score": 3,
+          "url": "https://gardening.stackexchange.com/a/34001"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "51721_1",
+          "doc_id": "51721",
+          "score": 0,
+          "url": "https://gardening.stackexchange.com/a/51721"
+        }
+      ],
+      "answer": "To treat white powdery mealybugs hiding on the leaves of your succulents, you can try the following methods:\n\n* Blast the mealybugs with a spray bottle, using a pump-up bottle that works best [3].\n* Mix a couple of drops of dish soap with water and spray it on the affected area to ensure that any stragglers die [3].\n* If the above method doesn't work, use a 50/50 water and rubbing alcohol mix and dab and twist off the mealybugs [3].\n* To prevent mealybugs from living in the soil and at the base of the pot, it's best to have a sterile environment [3].\n\nIt's also recommended to thoroughly scrub the container with bleach and rinse it with fresh water to make sure all mealybug eggs are destroyed [2].\n\nNote: It's essential to repeat the treatment in a couple of weeks to ensure that all mealybugs are truly gone, and to check the plant every week until you're sure all mealybugs are gone [2].",
+      "total_time_sec": 30.88
+    },
+    {
+      "id": 15,
+      "category": "simple",
+      "query": "Is regular tap water safe for watering an aloe plant, or should I filter or boil it first?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "9807_1"
+      ],
+      "retrieved_chunks": [
+        "9816_1",
+        "39215_1",
+        "31422_1",
+        "46547_1",
+        "24974_1"
+      ],
+      "recall_at_5": 0.0,
+      "hit_at_5": false,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 3,
+          "chunk_id": "31422_1",
+          "doc_id": "31422",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/31422"
+        }
+      ],
+      "answer": "Based on the provided context sources, it is recommended to use filtered or boiled water for watering an aloe plant, as tap water may contain high levels of salts that can cause problems for the plant [3]. \n\n[3] suggests using bottled water or boiling tap water to remove salts, which can be beneficial for aloe plants [3].",
+      "total_time_sec": 19.1
+    },
+    {
+      "id": 16,
+      "category": "simple",
+      "query": "Can I plant a grafted moon cactus and an Echeveria together in the same pot using potting soil mixed with beach sand?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "14838_1"
+      ],
+      "retrieved_chunks": [
+        "14838_1",
+        "32738_1",
+        "14676_1",
+        "61450_1",
+        "33902_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 2,
+          "chunk_id": "32738_1",
+          "doc_id": "32738",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/32738"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "14676_1",
+          "doc_id": "14676",
+          "score": 4,
+          "url": "https://gardening.stackexchange.com/a/14676"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "61450_1",
+          "doc_id": "61450",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/61450"
+        }
+      ],
+      "answer": "Based on the provided context sources, I would advise against using potting soil mixed with beach sand for a grafted moon cactus and an Echeveria together. \n\nBeach sand is not recommended as it can be too coarse and may cause drainage issues [2]. Additionally, beach sand may contain high levels of salt, which can be detrimental to the plants [2]. \n\nA better option would be to use a cactus mix specifically designed for succulents, which would provide the necessary drainage and aeration for both plants. This mix would also be less likely to cause root rot due to excessive moisture [4]. \n\nUsing a cactus mix would also be in line with the advice given in [3], which recommends using a mix of sharp sand, coir, and pumice for optimal drainage and aeration. \n\nIt's worth noting that the specific soil mix and conditions may vary depending on the specific needs of the plants, but based on the provided context, using a cactus mix would be a safer and more suitable option.",
+      "total_time_sec": 31.78
+    },
+    {
+      "id": 17,
+      "category": "simple",
+      "query": "My cat chewed on my Echeveria—is it toxic to cats, and how does it compare to a Jade plant?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "16336_1"
+      ],
+      "retrieved_chunks": [
+        "16336_1",
+        "47265_1",
+        "37645_1",
+        "65808_1",
+        "23381_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "16336_1",
+          "doc_id": "16336",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/16336"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "37645_1",
+          "doc_id": "37645",
+          "score": 0,
+          "url": "https://gardening.stackexchange.com/a/37645"
+        }
+      ],
+      "answer": "Based on the provided context sources, it appears that Echeveria is not toxic to cats, unlike the Jade plant (Crassula species) [1]. However, it's essential to note that the toxicity of Echeveria to cats is not explicitly stated in the context sources. \n\nThe context source [3] mentions that Crassula species, including the Jade plant, is toxic to humans and can cause a bad rash, but it does not provide information on its toxicity to cats. \n\nTo address the question, I would recommend consulting a reliable source on plant toxicity to cats or seeking advice from a veterinarian or a qualified plant expert.",
+      "total_time_sec": 19.32
+    },
+    {
+      "id": 18,
+      "category": "simple",
+      "query": "Can I propagate or save healthy jade plant stem cuttings by placing them directly in a glass of water?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "22211_1"
+      ],
+      "retrieved_chunks": [
+        "47265_1",
+        "52351_1",
+        "65332_1",
+        "39256_1",
+        "49670_1"
+      ],
+      "recall_at_5": 0.0,
+      "hit_at_5": false,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "47265_1",
+          "doc_id": "47265",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/47265"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "52351_1",
+          "doc_id": "52351",
+          "score": 3,
+          "url": "https://gardening.stackexchange.com/a/52351"
+        }
+      ],
+      "answer": "No, you should not propagate or save healthy jade plant stem cuttings by placing them directly in a glass of water. According to [1], jade plants can \"seemingly mature cells at leaf margins or leaf surface resume meristematic activity and the products differentiate into root, stem, and leaf\" when drying out completely, but this is not a recommended method for propagation. [1] suggests that jade plants are \"light on water requirements\" and can survive being ignored for long periods, making it easier to propagate them through other methods.\n\nHowever, [2] suggests repotting the jade plant into a larger pot with drainage holes, which may help to propagate new roots. It's recommended to remove the mossy top layer and use fresh potting soil to pack around the rootball, allowing for better drainage and aeration.",
+      "total_time_sec": 29.98
+    },
+    {
+      "id": 19,
+      "category": "simple",
+      "query": "Are all store-bought Aloe Vera plants safe to eat in smoothies, or are some varieties toxic?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "24558_1"
+      ],
+      "retrieved_chunks": [
+        "24558_1",
+        "9816_1",
+        "24974_1",
+        "36889_1",
+        "24548_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "24558_1",
+          "doc_id": "24558",
+          "score": 6,
+          "url": "https://gardening.stackexchange.com/a/24558"
+        }
+      ],
+      "answer": "No, not all store-bought Aloe Vera plants are safe to eat in smoothies. While most varieties are probably harmless, some are actually toxic. It's best to stick to Aloe barbadensis (synonymous with Aloe vera) and Aloe arborescens, as they are the two most commonly commercially grown and used by the food and cosmetic industry [1]. However, it's essential to note that many Aloe varieties have not been scientifically evaluated in terms of their toxicity or consumability, so it's always best to err on the side of caution [1].",
+      "total_time_sec": 23.42
+    },
+    {
+      "id": 20,
+      "category": "simple",
+      "query": "Why did my healthy green aloe plant turn a pale gray color right after I moved it outside into the sun?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "24604_1"
+      ],
+      "retrieved_chunks": [
+        "52394_1",
+        "24224_1",
+        "47032_1",
+        "48729_1",
+        "8346_1"
+      ],
+      "recall_at_5": 0.0,
+      "hit_at_5": false,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "52394_1",
+          "doc_id": "52394",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/52394"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "24224_1",
+          "doc_id": "24224",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/24224"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "47032_1",
+          "doc_id": "47032",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/47032"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "48729_1",
+          "doc_id": "48729",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/48729"
+        }
+      ],
+      "answer": "Based on the provided context sources, it appears that your aloe plant turned pale gray (or pale, as mentioned in [2]) after being moved outside into the sun because it was not accustomed to direct sunlight. This is consistent with [1] and [4], which suggest that aloe plants can become stressed and turn pale when exposed to too much direct sunlight.\n\nIt's likely that your plant was adapted to the lower light conditions indoors and was not prepared for the increased light intensity outdoors. This is also supported by [3], which suggests that aloes need little amount of light and can become stressed if placed in direct sun.\n\nTo prevent this from happening in the future, it's recommended to provide your aloe plant with indirect light, as suggested in [1] and [3]. If you must place it in direct sunlight, do so for a short period and then move it to a spot with indirect light to prevent further stress.\n\nIn your case, since you've already moved your plant outside, it's best to bring it back indoors and provide it with indirect light to help it recover. You can also try pruning the affected leaves and reducing watering to help your plant heal.",
+      "total_time_sec": 30.26
+    },
+    {
+      "id": 21,
+      "category": "simple",
+      "query": "Which succulents tolerate lower light on windowsills, and which ones look poor without full sunlight?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "2877_1"
+      ],
+      "retrieved_chunks": [
+        "2877_1",
+        "49236_1",
+        "52406_2",
+        "48572_1",
+        "33656_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "2877_1",
+          "doc_id": "2877",
+          "score": 6,
+          "url": "https://gardening.stackexchange.com/a/2877"
+        }
+      ],
+      "answer": "According to the context sources, plants like Gasteria and Haworthia can grow well on windowsills with lower light, but they may not reach their most compact attractive form and may not develop interesting colors [1]. These plants can tolerate lower light, but they may not look as good without full sunlight [1]. On the other hand, plants like Echeveria, Sedum, Semperivums, and Pachyveria (Echeveria x Pachyphytum) tend to look poorly if they don't get full sunlight [1].",
+      "total_time_sec": 29.21
+    },
+    {
+      "id": 22,
+      "category": "simple",
+      "query": "Are eastern prickly pear (Opuntia humifusa) cactus pads safe to eat?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "14189_1"
+      ],
+      "retrieved_chunks": [
+        "14189_1",
+        "37426_1",
+        "14925_1",
+        "29729_1",
+        "46203_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "14189_1",
+          "doc_id": "14189",
+          "score": 6,
+          "url": "https://gardening.stackexchange.com/a/14189"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "37426_1",
+          "doc_id": "37426",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/37426"
+        }
+      ],
+      "answer": "According to the context sources, the eastern prickly pear (Opuntia humifusa) cactus pads are edible, but it's recommended to exercise caution, especially if you have allergic reactions to new foods [1]. The spines and irritating hairs on the pads are extremely treacherous, so proper handling is necessary [2].",
+      "total_time_sec": 14.56
+    },
+    {
+      "id": 23,
+      "category": "simple",
+      "query": "Why did the red ball on top of my grafted Hibotan cactus dry up while a green cactus is growing out of the top?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "24016_1"
+      ],
+      "retrieved_chunks": [
+        "24016_1",
+        "8520_1",
+        "30311_1",
+        "42220_1",
+        "42420_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "24016_1",
+          "doc_id": "24016",
+          "score": 7,
+          "url": "https://gardening.stackexchange.com/a/24016"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "8520_1",
+          "doc_id": "8520",
+          "score": 4,
+          "url": "https://gardening.stackexchange.com/a/8520"
+        }
+      ],
+      "answer": "Based on the provided context sources, it appears that the red ball on top of your grafted Hibotan cactus (Gymnocalycium mihanovichii friedrichii) has dried up due to a failed graft. The graft has died, and the green cactus is now producing secondary growth on its own [1]. This is because the red cactus part, which lacks chlorophyll, relies on the green cactus part for water and nutrients, and the graft has failed to establish a healthy connection [1].\n\nIt's also possible that the low light conditions and excessive watering may have contributed to the failure of the graft, as suggested by source [2]. However, the exact cause of the red ball drying up is not explicitly stated in the provided context sources.",
+      "total_time_sec": 26.47
+    },
+    {
+      "id": 24,
+      "category": "simple",
+      "query": "Why are the decorative rocks on top of my store-bought succulent pot glued together, and should I remove them?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "24858_1"
+      ],
+      "retrieved_chunks": [
+        "24858_1",
+        "56358_1",
+        "63313_1",
+        "43543_1",
+        "43523_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "24858_1",
+          "doc_id": "24858",
+          "score": 7,
+          "url": "https://gardening.stackexchange.com/a/24858"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "56358_1",
+          "doc_id": "56358",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/56358"
+        }
+      ],
+      "answer": "The decorative rocks on top of your store-bought succulent pot are glued together to prevent them from falling out during shipping. However, they offer no benefit to the plant and should be removed if possible [1]. Removing the rocks can help prevent damage to the plant and allow for better assessment of the soil's dryness, which is essential for the plant's health [2].",
+      "total_time_sec": 20.05
+    },
+    {
+      "id": 25,
+      "category": "simple",
+      "query": "What succulent grows tiny plantlets along its leaf edges, and is it safe around pets and children?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "30003_1"
+      ],
+      "retrieved_chunks": [
+        "30003_1",
+        "48341_1",
+        "22164_1",
+        "5916_1",
+        "23003_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "30003_1",
+          "doc_id": "30003",
+          "score": 3,
+          "url": "https://gardening.stackexchange.com/a/30003"
+        }
+      ],
+      "answer": "The succulent that grows tiny plantlets along its leaf edges is Kalanchoe daigremontiana, also known as \"Mother of Thousands\" [1]. This plant is poisonous to both pets and children, as all parts of the plant are toxic [1]. It is hardy in zones 9-11 and prefers average room temperatures of 60-75°F (16-24°C) indoors, with bright to full sun [1].",
+      "total_time_sec": 26.4
+    },
+    {
+      "id": 26,
+      "category": "complex",
+      "query": "How do I get a Thanksgiving cactus (Schlumbergera) to set flower buds and then produce fruit with seeds?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "2913_1",
+        "2913_2"
+      ],
+      "retrieved_chunks": [
+        "2913_1",
+        "2913_2",
+        "2913_3",
+        "42703_2",
+        "34638_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "2913_1",
+          "doc_id": "2913",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/2913"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "2913_2",
+          "doc_id": "2913",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/2913"
+        }
+      ],
+      "answer": "To get a Thanksgiving cactus (Schlumbergera) to set flower buds and produce fruit with seeds, follow these steps:\n\n1. **Optimal growing conditions**: Ensure your Schlumbergera is grown in free-draining, humus-rich, somewhat acid soil [1]. Keep the plant just moist throughout the year, avoiding underwatering or overwatering [1]. Provide very low light levels, as continuous darkness for at least 12 hours is necessary to induce bud formation [1].\n2. **Cool temperatures**: Provide cool days (60-65°F/16-18°C) and nights (45-55°F/7-13°C) to induce bud formation [1]. Once buds set, provide warmer days (70-75°F/21-24°C) and nights (60-70°F/16-21°C) to promote fruiting [1].\n3. **Withholding water**: Withholding water from the plant has been shown not to speed bud formation [1].\n4. **Fertilization**: Feed your Schlumbergera every 2 weeks with a balanced liquid fertilizer diluted by half [2]. After blooms have dropped, stop fertilizing for a month [2].\n5. **Cross-pollination**: Schlumbergera typically require cross-pollination to produce fruit [2]. To achieve this, you'll need a second Schlumbergera truncata specimen that's not a clone [2]. You can either leave it up to the birds and bees to pollinate or manually fertilize by coating the stigma of one flower with pollen from the other plant [2].\n6. **Pollination**: Identify the stigma of a flower where you'd like to see fruit and coat it with pollen from the other cactus plant [2]. The pollen should be a yellow clump hanging off the end of the filament [2].\n7. **Patience**: It may take several months for your Schlumbergera to produce flowers and fruit, so be patient and enjoy the process.\n\nBy following these steps, you should be able to induce flower buds and produce fruit with seeds on your Thanksgiving cactus (Schlumbergera).",
+      "total_time_sec": 59.24
+    },
+    {
+      "id": 27,
+      "category": "complex",
+      "query": "What protective gloves and tools are best for repotting spiny cacti and picking up fallen prickly segments?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "3007_1",
+        "8027_1",
+        "8835_1"
+      ],
+      "retrieved_chunks": [
+        "8835_1",
+        "43817_1",
+        "669_1",
+        "43957_1",
+        "42459_1"
+      ],
+      "recall_at_5": 0.3333333333333333,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "8835_1",
+          "doc_id": "8835",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/8835"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "43817_1",
+          "doc_id": "43817",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/43817"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "669_1",
+          "doc_id": "669",
+          "score": 8,
+          "url": "https://gardening.stackexchange.com/a/669"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "43957_1",
+          "doc_id": "43957",
+          "score": 3,
+          "url": "https://gardening.stackexchange.com/a/43957"
+        },
+        {
+          "source_num": 5,
+          "chunk_id": "42459_1",
+          "doc_id": "42459",
+          "score": 0,
+          "url": "https://gardening.stackexchange.com/a/42459"
+        }
+      ],
+      "answer": "For repotting spiny cacti, it's recommended to use old foam cushions that are as deep as the spikes to allow for safe and easy handling [4]. Additionally, drying the soil out before repotting can also be beneficial [4].\n\nFor picking up fallen prickly segments, it's suggested to use pinch-style pick-up tools, such as those used for picking up garbage, which can be used to grip and drag a fallen cacti segment [1]. Alternatively, using a four-tine cultivator can also be effective for larger pieces [5].\n\nIt's also recommended to use bare hands or extra-large tweezers to hold the cactus, especially for more intimate handling [5]. However, it's not recommended to use household cleaning gloves or cloth, as sharp spines can pierce through them [2]. Instead, using industrial gloves, such as those used by builders, can provide better protection [2].\n\nNewspaper can also be used to deflect spines and protect skin, and can be used to wrap around the cactus to carry it to compost or trash [3].",
+      "total_time_sec": 33.48
+    },
+    {
+      "id": 28,
+      "category": "complex",
+      "query": "What makes a good homemade soil mix for cacti and succulents, what type of sand should I avoid, and should I put gravel at the bottom of the pot?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "1737_1",
+        "8120_1",
+        "7028_1"
+      ],
+      "retrieved_chunks": [
+        "49382_1",
+        "61450_1",
+        "14838_1",
+        "34638_1",
+        "7028_1"
+      ],
+      "recall_at_5": 0.3333333333333333,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "49382_1",
+          "doc_id": "49382",
+          "score": 0,
+          "url": "https://gardening.stackexchange.com/a/49382"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "14838_1",
+          "doc_id": "14838",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/14838"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "34638_1",
+          "doc_id": "34638",
+          "score": 2,
+          "url": "https://gardening.stackexchange.com/a/34638"
+        },
+        {
+          "source_num": 5,
+          "chunk_id": "7028_1",
+          "doc_id": "7028",
+          "score": 3,
+          "url": "https://gardening.stackexchange.com/a/7028"
+        }
+      ],
+      "answer": "Based on the provided context sources, a good homemade soil mix for cacti and succulents should include a combination of materials that provide good drainage and aeration. \n\nAvoid using sand as it can fill in the pore spaces and create a waterlogged mix [1]. Instead, consider using small crushed rock, such as chicken grit, to improve drainage and aeration [3]. \n\nGravel should not be used at the bottom of the pot, as it can act as a barrier to drainage and reduce the amount of soil in the pot [5]. \n\nA 50/50 mix of coconut coir and TurfaceMVP (landscape/sports field suppliers) is recommended, with the addition of pumice or oil absorbent to improve drainage and aeration [4]. \n\nThe ideal mix should include a balance of organic and inorganic materials, with a focus on providing good drainage and aeration. Avoid using garden soil, as it can hold too much moisture and encourage the growth of mold, fungus, and insects [4]. \n\nIn summary, a good homemade soil mix for cacti and succulents should include a combination of materials such as coconut coir, TurfaceMVP, pumice, or oil absorbent, with a focus on providing good drainage and aeration.",
+      "total_time_sec": 40.5
+    },
+    {
+      "id": 29,
+      "category": "complex",
+      "query": "Which Aloe species is safe for making fresh juice, how should I harvest the leaves, and what part must be removed before drinking?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "24558_1",
+        "23614_1",
+        "22516_1"
+      ],
+      "retrieved_chunks": [
+        "22516_1",
+        "23614_1",
+        "24548_1",
+        "24558_1",
+        "31455_1"
+      ],
+      "recall_at_5": 1.0,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 2,
+          "chunk_id": "23614_1",
+          "doc_id": "23614",
+          "score": 4,
+          "url": "https://gardening.stackexchange.com/a/23614"
+        },
+        {
+          "source_num": 4,
+          "chunk_id": "24558_1",
+          "doc_id": "24558",
+          "score": 6,
+          "url": "https://gardening.stackexchange.com/a/24558"
+        }
+      ],
+      "answer": "To make fresh Aloe vera juice, you should use Aloe barbadensis (also known as Aloe vera) [4]. \n\nTo harvest the leaves, cut them as close to the base of the plant as possible, and remove about 2-3 inches of the leaf to get a tablespoon of juice [2]. \n\nBefore drinking, remove the Aloin compound, which is the yellowish slimy layer underneath the skin of the leaf, and only use the pure gel underneath [2].",
+      "total_time_sec": 28.4
+    },
+    {
+      "id": 30,
+      "category": "complex",
+      "query": "How should I overwinter an Aloe plant indoors to prevent etiolation, and how do I move it back outside in spring without sunburn?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "23181_1",
+        "19506_1",
+        "24604_1"
+      ],
+      "retrieved_chunks": [
+        "23181_1",
+        "23181_2",
+        "2602_1",
+        "24224_1",
+        "38646_1"
+      ],
+      "recall_at_5": 0.3333333333333333,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "23181_1",
+          "doc_id": "23181",
+          "score": 8,
+          "url": "https://gardening.stackexchange.com/a/23181"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "23181_2",
+          "doc_id": "23181",
+          "score": 8,
+          "url": "https://gardening.stackexchange.com/a/23181"
+        },
+        {
+          "source_num": 3,
+          "chunk_id": "2602_1",
+          "doc_id": "2602",
+          "score": 17,
+          "url": "https://gardening.stackexchange.com/a/2602"
+        }
+      ],
+      "answer": "To overwinter an Aloe plant indoors to prevent etiolation, follow these steps:\n\n1. Place the plant in an area with bright light for 10 hours a day, ideally between 40-60°F (4-15°C) [1].\n2. Let the soil dry out, but not completely dry, as watering can cause growth [1].\n3. Do not fertilize the plant during the winter months [3].\n4. Keep the plant away from direct sunlight, especially during the heat of summer [3].\n\nTo move the Aloe plant back outside in spring without sunburn:\n\n1. Harden off the plant by gradually exposing it to direct sunlight over the course of 7-10 days [1, 2].\n2. Start by placing the plant in a shaded area outdoors for a few hours a day, then gradually increase the duration of direct sunlight [1, 2].\n3. Monitor the plant's response and adjust the hardening-off process as needed.\n\nBy following these steps, you can help prevent etiolation and ensure a smooth transition for your Aloe plant when moving it back outside in the spring.",
+      "total_time_sec": 36.45
+    },
+    {
+      "id": 31,
+      "category": "complex",
+      "query": "What is the most reliable way to propagate Aloe vera, can I separate pups while the mother plant is blooming, and what if a pup has no roots?",
+      "should_refuse": false,
+      "expected_chunk_ids": [
+        "20099_1",
+        "7405_1",
+        "22776_1"
+      ],
+      "retrieved_chunks": [
+        "65332_1",
+        "20099_1",
+        "22774_1",
+        "65333_1",
+        "22776_1"
+      ],
+      "recall_at_5": 0.6666666666666666,
+      "hit_at_5": true,
+      "contract_passed": true,
+      "is_refusal": false,
+      "refusal_correct": null,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Citation contract satisfied.",
+      "cited_sources": [
+        {
+          "source_num": 1,
+          "chunk_id": "65332_1",
+          "doc_id": "65332",
+          "score": 1,
+          "url": "https://gardening.stackexchange.com/a/65332"
+        },
+        {
+          "source_num": 2,
+          "chunk_id": "20099_1",
+          "doc_id": "20099",
+          "score": 7,
+          "url": "https://gardening.stackexchange.com/a/20099"
+        },
+        {
+          "source_num": 5,
+          "chunk_id": "22776_1",
+          "doc_id": "22776",
+          "score": 5,
+          "url": "https://gardening.stackexchange.com/a/22776"
+        }
+      ],
+      "answer": "The most reliable way to propagate Aloe vera is by separating pups, which have fully formed leaves and their own root system, making it easy to get them to grow as long as the roots are not damaged during separation [2]. \n\nSeparating pups while the mother plant is blooming is not recommended, as it can be stressful for the plant. It's best to separate pups when the plant is not actively growing, such as during the winter months [1].\n\nIf a pup has no roots, it's best to try to root it in a pot with a well-draining medium, such as coir, and keep it watered regularly. You can also use staking to keep the pup upright and provide support. If you have rooting hormone, you can dip the stem to give it a better chance of rooting [5].",
+      "total_time_sec": 25.61
+    },
+    {
+      "id": 32,
+      "category": "negative",
+      "query": "How can I change the soil pH to turn my outdoor hydrangea blooms from pink to blue?",
+      "should_refuse": true,
+      "expected_chunk_ids": [],
+      "retrieved_chunks": [
+        "20703_1",
+        "30877_1",
+        "42747_1",
+        "20452_1",
+        "54877_1"
+      ],
+      "recall_at_5": null,
+      "hit_at_5": null,
+      "contract_passed": true,
+      "is_refusal": true,
+      "refusal_correct": true,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Valid refusal due to insufficient context.",
+      "cited_sources": [],
+      "answer": "I do not have enough information in the provided context to answer this question. The context sources are related to cacti and succulents, and do not provide information on how to change the soil pH for an outdoor hydrangea bloom.",
+      "total_time_sec": 16.32
+    },
+    {
+      "id": 33,
+      "category": "negative",
+      "query": "What should I add to vase water to make cut tulips and peonies stay fresh longer?",
+      "should_refuse": true,
+      "expected_chunk_ids": [],
+      "retrieved_chunks": [
+        "9270_1",
+        "42459_1",
+        "66001_1",
+        "24485_1",
+        "679_1"
+      ],
+      "recall_at_5": null,
+      "hit_at_5": null,
+      "contract_passed": true,
+      "is_refusal": true,
+      "refusal_correct": true,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Valid refusal due to insufficient context.",
+      "cited_sources": [],
+      "answer": "I do not have enough information in the provided context to answer this question. The context sources are about succulent and cactus care, and do not mention cut tulips or peonies.",
+      "total_time_sec": 11.0
+    },
+    {
+      "id": 34,
+      "category": "negative",
+      "query": "How long should a New York cheesecake bake to achieve a creamy center?",
+      "should_refuse": true,
+      "expected_chunk_ids": [],
+      "retrieved_chunks": [
+        "61970_1",
+        "34741_2",
+        "33949_1",
+        "47910_1",
+        "33103_1"
+      ],
+      "recall_at_5": null,
+      "hit_at_5": null,
+      "contract_passed": true,
+      "is_refusal": true,
+      "refusal_correct": true,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Valid refusal due to insufficient context.",
+      "cited_sources": [],
+      "answer": "I do not have enough information in the provided context to answer this question. The context sources are related to succulent and cactus care, and none of them mention baking a New York cheesecake or its baking time.",
+      "total_time_sec": 13.15
+    },
+    {
+      "id": 35,
+      "category": "negative",
+      "query": "What was the very first horror game?",
+      "should_refuse": true,
+      "expected_chunk_ids": [],
+      "retrieved_chunks": [
+        "14676_1",
+        "30083_1",
+        "43614_1",
+        "37346_1",
+        "31422_2"
+      ],
+      "recall_at_5": null,
+      "hit_at_5": null,
+      "contract_passed": true,
+      "is_refusal": true,
+      "refusal_correct": true,
+      "false_refusal": false,
+      "attempts": 1,
+      "validation_reason": "Valid refusal due to insufficient context.",
+      "cited_sources": [],
+      "answer": "I do not have enough information in the provided context to answer this question. The context sources [1] to [5] do not mention horror games or the history of horror games.",
+      "total_time_sec": 9.47
+    }
+  ]
+}
