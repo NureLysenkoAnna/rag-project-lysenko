@@ -10,6 +10,8 @@ EMBEDDINGS_PATH = DATA_DIR / "embeddings.npy"
 CHROMA_DIR = BASE_DIR / "chroma_db"
 EVAL_SET_PATH = BASE_DIR / "tests" / "eval-set.jsonl"
 OUTPUTS_DIR = BASE_DIR / "outputs"
+GOLD_SET_PATH = BASE_DIR / "tests" / "gold-set.jsonl"
+GOLD_SET_RESULTS_PATH = OUTPUTS_DIR / "gold_set_eval.json"
 
 # Параметри векторної бази та моделі
 COLLECTION_NAME = "succulents"
